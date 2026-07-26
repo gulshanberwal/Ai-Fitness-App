@@ -73,13 +73,13 @@ backend/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repository.git
+git clone https://github.com/gulshanberwal/Ai-Fitness-App.git
 ```
 
 ### 2. Move into the project
 
 ```bash
-cd your-repository
+cd Ai-Fitness-App
 ```
 
 ### 3. Install dependencies
@@ -106,6 +106,8 @@ GEMINI_API_KEY=your_google_gemini_api_key
 IMAGEKIT_PUBLIC_KEY=your_imagekit_public_key
 IMAGEKIT_PRIVATE_KEY=your_imagekit_private_key
 IMAGEKIT_URL_ENDPOINT=your_imagekit_url_endpoint
+
+NODE_ENV=development
 
 EMAIL_USER=your_email
 EMAIL_PASSWORD=your_email_password
